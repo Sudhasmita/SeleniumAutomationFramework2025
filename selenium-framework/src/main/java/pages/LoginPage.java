@@ -10,7 +10,7 @@ public class LoginPage {
 	private By usernameTextBox = By.id("Email");
 	private By passwordTextBox = By.id("Password");
 	private By loginButton = By.xpath("/html/body/div[6]/main/div/section/div/div[2]/div[1]/div/form/div[3]/button");
-	// Login Button Locator might change.
+	// Login Button locator might change
 	
 	public LoginPage(WebDriver driver)
 	{
